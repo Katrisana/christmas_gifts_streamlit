@@ -1,0 +1,12 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.15.0, pytest-9.2.0, pluggy-1.7.0 -- /Users/katerynakorniyets/Documents/AI_Programming/Lesson 6/christmas_gifts/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/katerynakorniyets/Documents/AI_Programming/Lesson 6/christmas_gifts
+plugins: anyio-4.16.0
+collecting ... collected 3 items
+
+tests/test_gifts.py::test_calculate_summary_basic PASSED                 [ 33%]
+tests/test_gifts.py::test_calculate_summary_empty PASSED                 [ 66%]
+tests/test_gifts.py::test_calculate_summary_single_item PASSED           [100%]
+
+============================== 3 passed in 0.02s ===============================
